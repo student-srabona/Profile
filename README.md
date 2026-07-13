@@ -5,10 +5,12 @@
 
 💻 Interested in:
 - Generative AI
+- Agentic AI
 - AWS Cloud
 - Machine Learning
 - Python
 - SQL
+  
 
 🚀 Current Project:
 Wind Turbine GenAI SME Assistant using AWS Lambda, API Gateway, Amazon Bedrock (Nova), and Streamlit.
@@ -23,5 +25,5 @@ Nova Chatbot using Langchain,Amazon Bedrock and Streamlit.
 * AWS Educate Academy Machine Learning Foundations -Training Badge
 * Transformer Models and BERT Models from Google cloud Skills
 
-> Credential links can be added next to each certification (Oracle, Credly, etc.) for easy verification.
+
 
